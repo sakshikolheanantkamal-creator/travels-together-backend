@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "slug": "7-day-arctic-norway-road-trip",
+    "title": "7-Day Arctic Norway Road Trip",
+    "description": "A complete winter itinerary from Tromso to the Lofoten Islands, focusing on Northern Lights and scenic fjords.",
+    "duration": "7 Days",
+    "difficulty": "Moderate",
+    "bestTime": "January - March",
+    "image": "/src/assets/norway.jpg",
+    "highlights": [
+      "Northern Lights Chasing",
+      "Lofoten Islands",
+      "Fjord Cruises",
+      "Reindeer Sledding"
+    ],
+    "days": [
+      {
+        "day": 1,
+        "title": "Arrival in Tromso",
+        "activity": "Arrive in Tromso, the Gateway to the Arctic. Check into your hotel and enjoy a cozy dinner in the city center.",
+        "tips": "Visit the Arctic Cathedral in the evening."
+      },
+      {
+        "day": 2,
+        "title": "Aurora Chasing",
+        "activity": "Spend the day exploring Tromso. In the evening, join a professional aurora chasing tour to find clear skies.",
+        "tips": "Bring extra camera batteries; they drain fast in the cold."
+      },
+      {
+        "day": 3,
+        "title": "Drive to Senja",
+        "activity": "Pick up your rental car and drive to Senja Island. The scenic route offers breathtaking views of steep mountains.",
+        "tips": "Make sure your car has studded winter tires."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "5-day-finnish-lapland-adventure",
+    "title": "Finnish Lapland Family Adventure",
+    "description": "A 5-day magical journey through Rovaniemi and Levi, including Santa Claus Village and husky sledding.",
+    "duration": "5 Days",
+    "difficulty": "Easy",
+    "bestTime": "December - February",
+    "image": "/src/assets/finland.jpg",
+    "highlights": [
+      "Santa Claus Village",
+      "Husky Safari",
+      "Glass Igloo Stay",
+      "Snowman World"
+    ],
+    "days": [
+      {
+        "day": 1,
+        "title": "Welcome to Rovaniemi",
+        "activity": "Arrive in Rovaniemi and cross the Arctic Circle. Visit Santa Claus Village and meet the man himself.",
+        "tips": "Book your glass igloo stay at least 6 months in advance."
+      }
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "instagramReels": [
+    {
+      "title": "Chasing the Northern Lights",
+      "link": "https://www.instagram.com/p/DU-tO_Cigr5/",
+      "thumbnail": "https://picsum.photos/seed/northern/400/500"
+    },
+    {
+      "title": "Belgium’s Best Vegetarian Food",
+      "link": "https://www.instagram.com/p/DMSaZ_StHiq/",
+      "thumbnail": "https://picsum.photos/seed/belgium/400/500"
+    },
+    {
+      "title": "Inside Tomorrowland Winter",
+      "link": "https://www.instagram.com/reel/DWLKh8ojC2v/",
+      "thumbnail": "https://picsum.photos/seed/tomorrowland/400/500"
+    },
+    {
+      "title": "Hidden Cafes of Copenhagen",
+      "link": "#",
+      "thumbnail": "https://picsum.photos/seed/copenhagen/400/500"
+    },
+    {
+      "title": "Life in Lofoten Islands",
+      "link": "https://www.instagram.com/p/DV8frf2Da_e/",
+      "thumbnail": "https://picsum.photos/seed/lofoten/400/500"
+    },
+    {
+      "title": "Arctic Adventures",
+      "link": "#",
+      "thumbnail": "https://picsum.photos/seed/arctic/400/500"
+    }
+  ],
+  "youtubeFilms": [
+    {
+      "title": "The Arctic Experience",
+      "link": "https://www.youtube.com/watch?v=hpY6J7geeTg",
+      "thumbnail": "https://img.youtube.com/vi/5UFET190lkg/0.jpg"
+    },
+    {
+      "title": "A Day in Copenhagen",
+      "link": "https://www.youtube.com/@thetravellerstogether",
+      "thumbnail": "https://img.youtube.com/vi/vRHE3gr4bvg/0.jpg"
+    },
+    {
+      "title": "Belgium Vegetarian Guide",
+      "link": "https://www.youtube.com/@thetravellerstogether",
+      "thumbnail": "https://img.youtube.com/vi/eoXT8ez33xE/0.jpg"
+    },
+    {
+      "title": "Exploring Lofoten Islands",
+      "link": "https://www.youtube.com/@thetravellerstogether",
+      "thumbnail": "https://img.youtube.com/vi/eoXT8ez33xE/0.jpg"
+    },
+    {
+      "title": "Iceland South Coast Journey",
+      "link": "https://www.youtube.com/shorts/eoXT8ez33xE",
+      "thumbnail": "https://img.youtube.com/vi/TdGf7NdnmAw/0.jpg"
+    },
+    {
+      "title": "Scandinavian Winter Roadtrip",
+      "link": "https://www.youtube.com/@thetravellerstogether",
+      "thumbnail": "https://img.youtube.com/vi/V1hN7NID4p4/0.jpg"
+    }
+  ]
+}

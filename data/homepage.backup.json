@@ -1,0 +1,119 @@
+{
+  "hero": {
+    "title": "Travel Itinerary. Travel Deeper. Travel Together",
+    "subtitle": "Building independent travel systems for the curious and the conscious traveller.",
+    "images": [
+      "/uploads/image-1779705240038.jpg",
+      "/uploads/image-1779705248291.jpg",
+      "/uploads/image-1779705254064.jpg",
+      "/uploads/image-1779705261704.jpg",
+      "/uploads/image-1779705271583.jpg",
+      "/uploads/image-1779705419209.jpg"
+    ],
+    "recommendedLinks": [
+      {
+        "label": "Recommended Hotel",
+        "url": "https://happywedz.com/honeymoon",
+        "type": "hotel"
+      },
+      {
+        "label": "Recommended Activity",
+        "url": "https://happywedz.com/honeymoon",
+        "type": "activity"
+      }
+    ],
+    "description": ""
+  },
+  "aboutUs": {
+    "title": "About Rishabh & Rutuja",
+    "description": "The Travellers Together is built by Rishabh and Rutuja Nahata, travellers who believe journeys should be understood, not just experienced.",
+    "goal": "To help travellers explore the world with clarity, confidence, and independence."
+  },
+  "whatMakesUsDifferent": {
+    "title": "What Makes Us Different",
+    "cards": [
+      {
+        "title": "Decision-Ready Travel",
+        "description": "We don't just inspire travel. We help travellers decide.",
+        "items": [
+          "Experiences Worth the Journey",
+          "Hotels That Justify Their Price",
+          "Activities That Truly Matter",
+          "Places Safe to Skip"
+        ]
+      },
+      {
+        "title": "Money Intelligence",
+        "description": "Travel should be smart, not expensive. We decode:",
+        "items": [
+          "How Travel Pricing Works",
+          "Hidden Commissions in Bookings",
+          "Hotel Discount Opportunities",
+          "Credit Card Travel Benefits"
+        ]
+      },
+      {
+        "title": "Behaviour-Based Travel",
+        "description": "Destinations should match the traveller. Our guides map destinations based on:",
+        "items": [
+          "Personality Types",
+          "Travel Goals",
+          "Crowd Tolerance",
+          "Vegetarian Travel Intelligence"
+        ]
+      }
+    ]
+  },
+  "aboutSection": {
+    "title": "What Is The Travellers Together",
+    "problem": {
+      "title": "Travel is noisy today.",
+      "items": [
+        "Too many generic lists",
+        "Shortcuts that miss the magic",
+        "Opinions without accountability"
+      ],
+      "image": "/uploads/image-1779706454718.jpg"
+    },
+    "solution": {
+      "title": "A travel knowledge system.",
+      "subtitle": "Empowering you with tools to explore independently and intelligently.",
+      "items": [
+        "Plan Trips",
+        "Know Deeply",
+        "Avoid Mistakes",
+        "Travel Itinerary"
+      ],
+      "image": "/uploads/image-1779706492652.jpg"
+    }
+  },
+  "collaborations": {
+    "title": "Brands & Tourism Boards We’ve Worked With",
+    "items": [
+      {
+        "name": "Visit Norwayy",
+        "logo": "/uploads/image-1779711158340.webp"
+      },
+      {
+        "name": "Visit Finland",
+        "logo": "/uploads/image-1779711409688.jpg"
+      },
+      "Visit Iceland",
+      "Visit ",
+      "Visit",
+      "visit"
+    ]
+  },
+  "featuredGuides": {
+    "title": "Featured Travel Guides",
+    "items": [
+      "tromso-northern-lights",
+      "finnish-lapland-winter",
+      "best-time-scandinavia"
+    ]
+  },
+  "newsletter": {
+    "title": "Travel Itinerary",
+    "description": "Join our community and get exclusive travel insights delivered to your inbox."
+  }
+}

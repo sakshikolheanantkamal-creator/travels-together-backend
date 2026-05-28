@@ -1,0 +1,83 @@
+{
+  "updated": [],
+  "clean": [
+    {
+      "file": "data/about.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/blogs.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/guides.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/itineraries.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/homepage.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/gallery.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/videos.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/collaborations.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/post-admit.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/media.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/footer.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/stats.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/newsletter.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/contacts.json",
+      "status": "clean",
+      "urlsFound": 0
+    },
+    {
+      "file": "data/admin.json",
+      "status": "clean",
+      "urlsFound": 0
+    }
+  ],
+  "notFound": [],
+  "errors": [],
+  "totalUrlsFound": 0
+}

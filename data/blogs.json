@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "My Magical Night with the Aurora in Tromso",
+    "excerpt": "After waiting for hours in the freezing cold, the sky finally erupted in shades of green and purple. Here is my personal story of chasing the Northern Lights.",
+    "content": "\n      <p>The Arctic air was sharp, biting through my four layers of wool and down. We had been standing on the edge of a frozen fjord for three hours, our breath blooming like small clouds in the moonlight. \"Patience,\" our guide Hans had whispered. \"The Lady Aurora dances when she's ready, not when you are.\"</p>\n      <p>And then, it happened. A faint, milky streak appeared in the north. At first, it looked like a thin cloud, but then it began to pulse. Within minutes, the entire sky was alive. Waves of emerald green rippled across the stars, edged with ribbons of violet and magenta. It wasn't just light; it felt like a living thing, silent and immense.</p>\n      <h3>Why Tromso?</h3>\n      <p>Tromso sits directly under the auroral oval, making it one of the most reliable places on Earth to see this phenomenon. But even here, you need clear skies. That's why we drove two hours inland, away from the coastal clouds, to find this perfect window into the cosmos.</p>\n      <p>Chasing the lights isn't just about the photos; it's about the feeling of being tiny under the vast, ancient beauty of the universe. If you ever get the chance, go. Don't worry about the cold—the fire in the sky will keep you warm enough.</p>\n    ",
+    "author": "Rishabh Nahata",
+    "date": "May 15, 2026",
+    "category": "Personal Experience",
+    "image": "https://res.cloudinary.com/dwt48llcd/image/upload/v1779953807/travels-together/gvgyyvsfy53cenfg1r9m.jpg",
+    "slug": "aurora-tromso-experience",
+    "readTime": "6 min read"
+  },
+  {
+    "id": 2,
+    "title": "5 Hidden Gems in Helsinki You Must Visit",
+    "excerpt": "Beyond the famous cathedral, Helsinki hides some truly unique spots. From secret saunas to underground libraries, let's explore the local side of Finland.",
+    "content": "\n      <p>Helsinki is often overshadowed by its flashier neighbors like Stockholm or Copenhagen, but for those who know where to look, it offers a deep, quiet magic. Most tourists stick to Senate Square and the Market Bizarre, but the real heart of the city beats in its hidden corners.</p>\n      <h3>1. Loyly Sauna</h3>\n      <p>A masterpiece of wooden architecture on the waterfront. It's not just a sauna; it's a social hub where you can jump into the icy Baltic Sea and then warm up by a fireplace with a craft beer.</p>\n      <h3>2. Oodi Central Library</h3>\n      <p>Not your typical library. The top floor is a \"book heaven\" with sweeping views, but the middle floor is a workshop where you can 3D print, sew, and even record music for free.</p>\n      <p>Exploring Helsinki is about embracing the concept of \"Sisu\"—a unique Finnish brand of grit and determination. Whether you're walking across a frozen harbor or finding a secret jazz club, this city rewards the curious.</p>\n    ",
+    "author": "The Travellers Together",
+    "date": "May 10, 2026",
+    "category": "Destinations",
+    "image": "https://res.cloudinary.com/dwt48llcd/image/upload/v1779953809/travels-together/vfbvyox29qxjckshpwht.jpg",
+    "slug": "helsinki-hidden-gems",
+    "readTime": "4 min read"
+  },
+  {
+    "id": 3,
+    "title": "HHow to Pack for an Arctic Winter",
+    "excerpt": "Packing for -20°C is an art form. I learned it the hard way so you don't have to. Here are my top tips for staying warm and stylish.",
+    "content": "\n      <p>I still remember my first trip to Lapland. I wore jeans. Within ten minutes, my legs felt like two blocks of ice. Don't be like me. Arctic weather requires a technical approach to clothing known as the \"Three Layer System.\"</p>\n      <h3>The Base Layer</h3>\n      <p>Never use cotton. Cotton traps moisture and makes you cold. Use Merino wool or high-quality synthetics that wick sweat away from your skin.</p>\n      <h3>The Mid Layer</h3>\n      <p>This is your insulation. A thick fleece or a lightweight \"puffer\" jacket works best. This layer traps the heat your body produces.</p>\n      <h3>The Outer Layer</h3>\n      <p>Your shield against the wind and snow. It must be windproof and waterproof. Look for \"Gore-Tex\" or similar ratings.</p>\n      <p>Remember: there is no such thing as bad weather, only bad clothing. Pack smart, and you'll enjoy the Arctic wonderland in total comfort.</p>\n    ",
+    "author": "Travel Expert",
+    "date": "May 5, 2026",
+    "category": "Travel Tips",
+    "image": "https://res.cloudinary.com/dwt48llcd/image/upload/v1779953811/travels-together/texggj8xijfuhpu8zmwd.jpg",
+    "slug": "hhow-to-pack-for-an-arctic-winter",
+    "readTime": "7 min read"
+  }
+]

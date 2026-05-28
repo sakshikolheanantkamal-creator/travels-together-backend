@@ -1,0 +1,8 @@
+[
+  { "src": "/src/assets/norway.jpg", "tag": "Norway" },
+  { "src": "/src/assets/finland.jpg", "tag": "Finland" },
+  { "src": "/src/assets/belgium.jpg", "tag": "Belgium" },
+  { "src": "/src/assets/Denmark.jpg", "tag": "Denmark" },
+  { "src": "/src/assets/iceland.jpg", "tag": "Iceland" },
+  { "src": "/src/assets/Lofoten-Islands.jpg", "tag": "Lofoten Islands" }
+]

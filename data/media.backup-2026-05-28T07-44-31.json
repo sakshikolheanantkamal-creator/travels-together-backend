@@ -1,0 +1,71 @@
+{
+  "gallery": {
+    "title": "Journeys We've Captured",
+    "images": [
+      "https://picsum.photos/seed/travel1/800/600",
+      "https://picsum.photos/seed/travel2/800/600",
+      "https://picsum.photos/seed/travel3/800/600",
+      "https://res.cloudinary.com/dwt48llcd/image/upload/v1779953819/travels-together/zxwhxlhgn4yho9xvjjjf.jpg",
+      "https://res.cloudinary.com/dwt48llcd/image/upload/v1779953821/travels-together/nooabswj9pipqprl4nnk.jpg"
+    ]
+  },
+  "videos": {
+    "instagram": {
+      "title": "Instagram Reels",
+      "subtitle": "Short stories from the road",
+      "items": [
+        {
+          "title": "Chasing the Northern Lights",
+          "link": "https://www.instagram.com/p/DU-tO_Cigr5/",
+          "thumbnail": "https://picsum.photos/seed/northern/400/500"
+        },
+        {
+          "title": "Belgium's Best Vegetarian Food",
+          "link": "https://www.instagram.com/p/DMSaZ_StHiq/",
+          "thumbnail": "https://picsum.photos/seed/belgium/400/500"
+        },
+        {
+          "title": "Inside Tomorrowland Winter",
+          "link": "https://www.instagram.com/reel/DWLKh8ojC2v/",
+          "thumbnail": "https://picsum.photos/seed/tomorrowland/400/500"
+        },
+        {
+          "title": "nature ..",
+          "link": "https://www.instagram.com/rishabhnahata7/reel/DXtxmQkDSE9/",
+          "thumbnail": "https://res.cloudinary.com/dwt48llcd/image/upload/v1779953798/travels-together/l5l7ogmyn3cw7ggcigtb.jpg"
+        }
+      ]
+    },
+    "youtube": {
+      "title": "YouTube Travel Films",
+      "subtitle": "Deep dives into our journeys",
+      "items": [
+        {
+          "title": "The Arctic Experience",
+          "link": "https://www.youtube.com/shorts/5UFET190lkg",
+          "thumbnail": "https://img.youtube.com/vi/5UFET190lkg/maxresdefault.jpg"
+        },
+        {
+          "title": "A Day in Copenhagen",
+          "link": "https://www.youtube.com/shorts/vRHE3gr4bvg",
+          "thumbnail": "https://img.youtube.com/vi/vRHE3gr4bvg/maxresdefault.jpg"
+        },
+        {
+          "title": "New Film",
+          "link": "https://www.youtube.com/watch?v=F02_MVdAqCk",
+          "thumbnail": "https://res.cloudinary.com/dwt48llcd/image/upload/v1779953800/travels-together/qmdgqvzl4gll8oyyyk4c.jpg"
+        },
+        {
+          "title": "Travel Experience",
+          "link": "",
+          "thumbnail": "https://res.cloudinary.com/dwt48llcd/image/upload/v1779953802/travels-together/zgsxect7vb2qvr6fexgy.jpg"
+        },
+        {
+          "title": "New Film",
+          "link": "",
+          "thumbnail": "https://res.cloudinary.com/dwt48llcd/image/upload/v1779953834/travels-together/sddqkv02vh64lhzka7iq.jpg"
+        }
+      ]
+    }
+  }
+}

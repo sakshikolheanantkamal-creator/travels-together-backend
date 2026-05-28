@@ -1,0 +1,97 @@
+{
+  "success": [
+    {
+      "file": "data/about.json",
+      "status": "success",
+      "backup": "about.backup-2026-05-28T07-44-30.json",
+      "size": "0.51"
+    },
+    {
+      "file": "data/blogs.json",
+      "status": "success",
+      "backup": "blogs.backup-2026-05-28T07-44-30.json",
+      "size": "4.71"
+    },
+    {
+      "file": "data/guides.json",
+      "status": "success",
+      "backup": "guides.backup-2026-05-28T07-44-30.json",
+      "size": "7.92"
+    },
+    {
+      "file": "data/itineraries.json",
+      "status": "success",
+      "backup": "itineraries.backup-2026-05-28T07-44-30.json",
+      "size": "2.09"
+    },
+    {
+      "file": "data/homepage.json",
+      "status": "success",
+      "backup": "homepage.backup-2026-05-28T07-44-31.json",
+      "size": "4.15"
+    },
+    {
+      "file": "data/gallery.json",
+      "status": "success",
+      "backup": "gallery.backup-2026-05-28T07-44-31.json",
+      "size": "0.41"
+    },
+    {
+      "file": "data/videos.json",
+      "status": "success",
+      "backup": "videos.backup-2026-05-28T07-44-31.json",
+      "size": "2.12"
+    },
+    {
+      "file": "data/collaborations.json",
+      "status": "success",
+      "backup": "collaborations.backup-2026-05-28T07-44-31.json",
+      "size": "0.09"
+    },
+    {
+      "file": "data/post-admit.json",
+      "status": "success",
+      "backup": "post-admit.backup-2026-05-28T07-44-31.json",
+      "size": "4.16"
+    },
+    {
+      "file": "data/media.json",
+      "status": "success",
+      "backup": "media.backup-2026-05-28T07-44-31.json",
+      "size": "2.65"
+    },
+    {
+      "file": "data/footer.json",
+      "status": "success",
+      "backup": "footer.backup-2026-05-28T07-44-31.json",
+      "size": "1.80"
+    },
+    {
+      "file": "data/stats.json",
+      "status": "success",
+      "backup": "stats.backup-2026-05-28T07-44-31.json",
+      "size": "0.27"
+    },
+    {
+      "file": "data/newsletter.json",
+      "status": "success",
+      "backup": "newsletter.backup-2026-05-28T07-44-31.json",
+      "size": "0.00"
+    },
+    {
+      "file": "data/contacts.json",
+      "status": "success",
+      "backup": "contacts.backup-2026-05-28T07-44-31.json",
+      "size": "10.02"
+    },
+    {
+      "file": "data/admin.json",
+      "status": "success",
+      "backup": "admin.backup-2026-05-28T07-44-31.json",
+      "size": "0.11"
+    }
+  ],
+  "notFound": [],
+  "errors": [],
+  "timestamp": "2026-05-28T07:44:30.977Z"
+}

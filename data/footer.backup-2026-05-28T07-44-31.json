@@ -1,0 +1,87 @@
+{
+  "brand": {
+    "name": "The Travellers Together",
+    "description": "A travel intelligence platform helping independent travellers explore the world with clarity, confidence, and deeper understanding."
+  },
+  "socialLinks": [
+    {
+      "platform": "facebook",
+      "url": "#",
+      "icon": "facebook"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/rishabhnahata7/",
+      "icon": "instagram"
+    },
+    {
+      "platform": "twitter",
+      "url": "#",
+      "icon": "twitter"
+    },
+    {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@thetravellerstogether",
+      "icon": "youtube"
+    },
+    {
+      "platform": "pinterest",
+      "url": "#",
+      "icon": "pinterest"
+    }
+  ],
+  "exploreLinks": [
+    {
+      "label": "Destinations",
+      "url": "https://happywedz.com/honeymoon",
+      "isExternal": true
+    },
+    {
+      "label": "Travel Guides",
+      "url": "/travel-guide/tromso-northern-lights",
+      "isExternal": false
+    },
+    {
+      "label": "Blog",
+      "url": "/blog",
+      "isExternal": false
+    },
+    {
+      "label": "Itineraries",
+      "url": "/itineraries",
+      "isExternal": false
+    },
+    {
+      "label": "Travel Intelligence",
+      "url": "#",
+      "isExternal": false
+    }
+  ],
+  "companyLinks": [
+    {
+      "label": "Activity",
+      "url": "https://happywedz.com/travels",
+      "isExternal": true
+    },
+    {
+      "label": "Manifesto",
+      "url": "#",
+      "isExternal": false
+    },
+    {
+      "label": "Travel Itinerary",
+      "url": "/#newsletter",
+      "isExternal": false
+    },
+    {
+      "label": "Contact",
+      "url": "/contact",
+      "isExternal": false
+    }
+  ],
+  "newsletter": {
+    "title": "Join our Newsletter",
+    "description": "Get exclusive discounts & more!",
+    "buttonText": "JOIN"
+  }
+}
